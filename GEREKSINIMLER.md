@@ -1,7 +1,7 @@
 # Vetelsan İşletme Yönetim Sistemi — Gereksinim ve Mimari Dokümanı
 
 > Sürüm: 1.0 · Tarih: 05.12.2026
-> Durum: **Onaylandı (05.12.2026).** 1. ve 2. aşamalar tamamlandı.
+> Durum: **Onaylandı (05.12.2026).** 1., 2. ve 3. aşamalar tamamlandı.
 
 ### Netleşen kararlar (v0.2)
 | Konu | Karar |

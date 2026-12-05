@@ -85,4 +85,5 @@ Modül menüde ilgili grubun altında çıkar. Yetkileri **Roller ve yetkiler** 
 - 1. aşama (çekirdek) tamamlandı.
 - 2. aşama tamamlandı: **Cari hesaplar**, **Stok** (malzeme, depo, hareket, ortalama maliyet, reçete/üretim, sayım), **Teklif hazırlayıcı** (profteklif yapısında şablonlar, ölçüden otomatik malzeme, revizyon, canlı PDF önizleme).
   Teklif numarası 00355'ten başlar; **Teklif ayarları** ekranından değiştirilebilir. profteklif şablonları aynı söz dizimiyle oraya yapıştırılabilir.
-- Sıradaki aşama: İşler / Üretim takibi. Diğer modüller menüde "yakında" olarak görünür.
+- 3. aşama tamamlandı: **İşler / Üretim** (tekliften tek tıkla iş, ayarlanabilir üretim akışı, sürükle-bırak pano, liste, takvim, stoktan malzeme sarfı, işçilik ve gider, maliyet/kâr özeti, fason boya bilgileri, iş günlüğü ve fotoğraflar, geciken iş uyarıları).
+- Sıradaki aşama: Fatura ve Finans. Diğer modüller menüde "yakında" olarak görünür.

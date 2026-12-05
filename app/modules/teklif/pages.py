@@ -7,7 +7,7 @@ from fastapi import Request
 from fastapi.responses import Response
 from nicegui import app, events, ui
 
-from app.core import auth, files, settings
+from app.core import auth, files, registry, settings
 from app.core.formatting import para, sayi, tarih
 from app.core.permissions import CurrentUser
 from app.core.ui.grid import Col, DataGrid
@@ -140,6 +140,9 @@ class Editor:
                             if not t.kilitli:
                                 ui.menu_item('Revizyon oluştur', on_click=self.revise)
                             ui.menu_item('Kopyala (yeni teklif no)', on_click=self.copy)
+                        # Diğer modüllerin katkıları (ör. İşler: "İşe dönüştür")
+                        for _m, _label, fn in registry.extensions('teklif.menu', self.user):
+                            fn(self.user, t)
                         if t.durum == 'taslak' and user_can(self.user, 'teklif.sil'):
                             ui.separator()
                             ui.menu_item('Teklifi sil', on_click=self.delete).classes('text-negative')
